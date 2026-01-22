@@ -1,13 +1,13 @@
 {
   "$GMObject":"",
-  "%Name":"player",
+  "%Name":"objPlayer",
   "eventList":[],
   "managed":true,
-  "name":"player",
+  "name":"objPlayer",
   "overriddenProperties":[],
   "parent":{
-    "name":"COLDCURVE MACAPÁ",
-    "path":"COLDCURVE MACAPÁ.yyp",
+    "name":"COLDCURVE MACAPÁ",
+    "path":"COLDCURVE MACAPÁ.yyp",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -13,8 +13,8 @@
   ],
   "name":"Room1",
   "parent":{
-    "name":"COLDCURVE MACAPÁ",
-    "path":"COLDCURVE MACAPÁ.yyp",
+    "name":"COLDCURVE MACAPÁ",
+    "path":"COLDCURVE MACAPÁ.yyp",
   },
   "parentRoom":null,
   "physicsSettings":{
